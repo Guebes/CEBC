@@ -1,37 +1,65 @@
 * {
+  color: #fff;
   margin: 0;
   padding: 0;
-  display: block;
+  font-family: Share Tech, sans-serif;
+  font-style: normal;
+  font-weight: 400;
 }
 
 body {
   background-color: #04053a;
 }
 
-.container {
-  width: 1500px;
-  height: 900px;
-  display: flex;
-  overflow-x: hidden;
+header > .container {
+  width: 1520px;
+  height: 730px;
 }
 
-.img_header {
-  margin: auto;
+header > .container .hero-img-p {
+  isolation: isolate;
   position: relative;
 }
 
-.img_header img {
+header > .container .hero-img-p:before {
+  content: "";
   opacity: .3;
-}
-
-.logo_text .logo {
-  background-color: wheat;
+  z-index: -1;
+  background-image: url("../fundo.4d653432.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
   position: absolute;
   inset: 0;
 }
 
-.logo_text img {
-  mix-blend-mode: multiply;
-  opacity: 1;
+header > .container .hero-img-p > img {
+  height: 83px;
+  margin: 0 auto;
+  padding-top: 40px;
+  display: block;
+}
+
+header > .container .header_p {
+  text-align: center;
+  margin: 50px 0;
+  padding-bottom: 20px;
+  font-size: 20px;
+}
+
+@media (width <= 400px) {
+  header > .container .hero-img-p {
+    width: 100%;
+    height: 100%;
+    padding-top: 160px;
+  }
+
+  header > .container .hero-img-p > img {
+    height: 200px;
+  }
+
+  header > .container .header_p {
+    font-size: 60px;
+  }
 }
 /*# sourceMappingURL=main.css.map */

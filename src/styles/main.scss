@@ -1,42 +1,67 @@
-*{
+@import './mixins.scss';
+
+* {
     margin: 0;
     padding: 0;
-    display: block;
+    @include textfont;
 }
 
-body{
+body {
     background-color: rgb(4, 5, 58);
 }
 
-.container{
+header>.container {
+    width: 1520px;
+    height: 730px;
 
-    display: flex;
-    width: 1500px;
-    height: 900px;
-    overflow-x: hidden;
-}
+    .hero-img-p {
+        position: relative;
+        isolation: isolate;
 
-.img_header{
+        &::before {
+            content: "";
+            position: absolute;
+            inset: 0;
 
-    margin: auto;
-    position: relative;
+            background-image: url(../Img/fundo.png);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
 
-    img{
-        opacity: 30%;
-    }
-}
-
-.logo_text{
-
-    .logo{
-        
-        position: absolute;
-        inset: 0;
-        background-color: wheat;
+            opacity: 0.3;
+            z-index: -1;
+        }
     }
 
-    img{
-        mix-blend-mode:multiply;
-        opacity: 100%;
+    .hero-img-p>img {
+        margin: 0 auto;
+        display: block;
+        padding-top: 40px;
+        height: 83px;
+    }
+
+    .header_p {
+        text-align: center;
+        margin: 50px 0;
+        padding-bottom: 20px;
+        font-size: 20px;
+    }
+
+    @media(max-width: 3120px) {}
+
+    @media(max-width: 400px) {
+
+        .hero-img-p {
+            height: 100%;
+            width: 100%;
+            padding-top: 160px;
+        }
+        .hero-img-p > img{
+            height: 200px;
+        }
+
+        .header_p{
+            font-size: 60px;
+        }
     }
 }

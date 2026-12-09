@@ -1,4 +1,5 @@
-3740
+3743
+66C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\styles\mixins.scss134413110771773147 0
 77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sass\sass.default.js134365702642175024 0
 107C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\prefers-color-scheme.js134365678176678663 0
 85C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sass\types\value\string.d.ts134365702643424577 0
@@ -7,9 +8,8 @@
 82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\feature-flags\lib134365678187764050 1
 97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\filesystem.js134365678169403338 0
 56C:\Users\gabri\Desktop\2026\Ebac\Evento fic\package.json134365795967417152 0
-74C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img's\images\ebac_logo.svg134365716437416253 0
 132C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\source-map\parcel_sourcemap_node\artifacts\index.linux-x64-gnu.node134365678192279922 0
-48C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist134376913405323941 1
+48C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist134413318525624208 1
 95C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\css-sel3.js134365678165290161 0
 77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sharp\lib\utility.js134365795954472328 0
 106C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lmdb\libraries\liblmdb\mtest6.c134365678196392658 0
@@ -32,9 +32,6 @@
 93C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\esm\_define_property.js134365678155447762 0
 61C:\Users\gabri\Desktop\2026\Ebac\Evento fic\package-lock.json134365795967911839 0
 66C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\immutable134365702641384972 1
-70C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img's\images\ui-ux.png134365716437800622 0
-82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\semver\functions\rsort.js134365678168104328 0
-99C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\utility-types\dist\aliases-and-guards.d.ts134365678151346302 0
 84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\workers\lib\threads134365678175268055 1
 73C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\type-fest\source134365678169348166 1
 107C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\invalid-source-not-file134365678194314635 1
@@ -61,30 +58,29 @@
 85C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\type-fest\source\opaque.d.ts134365678159599117 0
 64C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\globals134365678166599767 1
 79C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sharp\src\utilities.cc134365795951873367 0
-60C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\main.js.map134376911155053291 0
+60C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\main.js.map134413318525624208 0
 91C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\graph\src\AdjacencyList.js134365678173817608 0
 63C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\dotenv134365678167446642 1
 119C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\invalid-source-missing\package.json134365678194284642 0
 78C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\color-convert\LICENSE134365678148593986 0
 90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\weak-lru-cache\tests\benchmark.js134365678148355882 0
 91C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\codeframe\src\codeframe.js134365678166165023 0
-47C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src134365716766760351 1
+47C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src134413123745463253 1
 74C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sass\package.json134365702642245983 0
-81C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\baseline-browser-mapping134365678153635210 1
-93C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_extends\package.json134365678159336239 0
-89C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\src\_instanceof.mjs134365678161838240 0
-103C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\wasm-multi-value.js134365678181455499 0
-70C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\cache134365678172833122 1
-79C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\ordered-binary\.claude134365678148112634 1
-95C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\src\_class_call_check.mjs134365678160959887 0
-87C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr\dist\index.min.js.map134365678167236365 0
-53C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img's134365716437005162 1
+80C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-svg134365678173247512 1
+82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\color-string\package.json134365795951638485 0
+51C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img134413123351344710 1
+65C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\src134365678198636685 1
+61C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@img134365795950637219 1
+104C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\input-file-accept.js134365678171485305 0
+89C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\lib\ParcelConfig.js134365678191469757 0
+77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\tslib\tslib.es6.html134365678152585896 0
+90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\dist\lib\statuses.js134365678178971788 0
+84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img\Back ground img - evento fic.jpg134376861790162109 0
 111C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\input-autocomplete-onoff.js134365678171384695 0
-58C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\index.html134376913405094939 0
+58C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\index.html134413138939301895 0
 81C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\detect-libc\package.json134365678157458185 0
 65C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr134365678167987489 1
-69C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img's\images\data.png134365716437335128 0
-97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\utility-types\dist\functional-helpers.js134365678150718270 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\MZ.js134365678175017989 0
 92C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_array_without_holes134365678156984473 1
 84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sass\types\value\mixin.d.ts134365702643011601 0
@@ -98,7 +94,7 @@
 70C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr\dist134365678167758020 1
 77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\picocolors\README.md134365678148582366 0
 87C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\type-fest\ts41\kebab-case.d.ts134365678159474860 0
-54C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\styles134365680614488124 1
+54C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\styles134409302050138590 1
 67C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\color-name134365678148481170 1
 111C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\wasm-nontrapping-fptoint.js134365678181507323 0
 76C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\commander\Readme.md134365678185055791 0
@@ -107,51 +103,37 @@
 89C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_get_prototype_of134365678159358288 1
 99C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\lib\requests\ConfigRequest.js134365678190051698 0
 94C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\runtime-rsc\src\RSCRuntime.js134365678179015489 0
-64C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\styles\main.scss134376914422019880 0
-77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\dotenv\lib\main.d.ts134365678167468696 0
-70C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\dotenv-expand134365678166956840 1
-102C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\node-gyp-build-optional-packages\package.json134365678152730383 0
-112C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_object_destructuring_empty\package.json134365678159817679 0
-77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\json5\lib\index.d.ts134365678166772741 0
-97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\baseline-browser-mapping\dist\types.d.ts134365678153610742 0
-60C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img's\images134376903521776532 1
-99C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\markdown-ansi\lib\markdown-ansi.js134365678156069818 0
-112C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_ts_add_disposable_resource\package.json134365678160242899 0
-77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\electron-to-chromium134365678158464196 1
-89C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\update-browserslist-db\README.md134365678163515694 0
-78C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\packager-html134365678181899695 1
-81C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\json5\dist\index.min.mjs134365678166643794 0
-90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\eot.js134365678168728363 0
-62C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@lmdb134365678145510226 1
-82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\parcel\src\.eslintrc.json134365678187641146 0
-100C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\sharedworkers.js134365678178165001 0
-102C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\matchesselector.js134365678173817608 0
-106C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lmdb\libraries\liblmdb\module.c134365678195976690 0
-93C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img's\images\Back ground img - evento fic.jpg134376861790162109 0
-88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\SM.js134365678178644082 0
-113C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\package-manager\test\fixtures\has-foo\subpackage134365678190258872 1
-84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lightningcss-win32-x64-msvc134365678148532101 1
-88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\GD.js134365678169990797 0
-72C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img's\images\backend.png134365716437185163 0
-109C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\keyboardevent-location.js134365678172522663 0
-73C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\readdirp\LICENSE134365702641064028 0
-98C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img's\images\Captura de tela 2026-10-28 164501.png134376903014484357 0
-90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\config-default\index.json134365678188863118 0
-77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\is-extglob\README.md134365678148272207 0
-73C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img's\images\frontend.png134365716437600474 0
-61C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sass134365702642298632 1
-119C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\custom-format-mismatch\package.json134365678194050263 0
-94C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_defaults\package.json134365678159191649 0
-106C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\invalid-source-missing134365678194274643 1
-100C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\src\_sliced_to_array_loose.mjs134365678162195889 0
-82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\semver\functions\patch.js134365678167941285 0
-107C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\alternate-stylesheet.js134365678158774814 0
-100C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\trusted-types.js134365678180266296 0
-79C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\diagnostic\src134365678185789384 1
-85C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\reporter-cli\LICENSE134365678187656055 0
-78C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sharp\src\pipeline.cc134365795951648603 0
-102C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-svg\lib\SVGTransformer.js134365678173179799 0
-70C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img's\images\fundo.png134365716437720572 0
+64C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\styles\main.scss134413318968855302 0
+63C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img\backend.png134365716437185163 0
+101C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-postcss\lib\constants.js134365678175681897 0
+76C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dict\dict2.txt134365678202727316 0
+89C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img\Captura de tela 2026-10-28 164501.png134376903014484357 0
+109C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\esm\_object_without_properties_loose.js134365678155915359 0
+82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\source-map-js\lib\util.js134365702641225424 0
+68C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\ansi-styles134365678148571862 1
+103C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\cjs\_class_private_method_set.cjs134365678153079722 0
+95C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr\dist\index-no-eval.min.js.map134365678166841920 0
+73C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr-extract134365678148697658 1
+80C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\reporter-tracer134365678185768417 1
+75C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\.package-lock.json134365795968226546 0
+93C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_type_of\package.json134365678160417610 0
+114C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\css-font-rendering-controls.js134365678163468993 0
+86C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\src\_extends.mjs134365678161720947 0
+96C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\src\_apply_decs_2203_r.mjs134365678160650051 0
+60C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img\data.png134365716437335128 0
+71C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\parcel\LICENSE134365678187479007 0
+97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\diagnostic\test\markdown.test.js134365678186038136 0
+91C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\source-map-js\lib\binary-search.js134365702640297262 0
+88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\RO.js134365678177475636 0
+81C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\packager-raw\src134365678180788074 1
+65C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img\ebac_logo.svg134365716437416253 0
+104C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\config-node-pipeline134365678188135260 1
+119C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\package-manager\test\fixtures\has-foo\node_modules\foo134365678190207800 1
+64C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img\frontend.png134365716437600474 0
+96C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\node-resolver-core\package.json134365678198138489 0
+61C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img\ui-ux.png134365716437800622 0
+61C:\Users\gabri\Desktop\2026\Ebac\Evento fic\src\Img\fundo.png134365716437720572 0
+67C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\base-x\src134365678167911291 1
 64C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\is-glob134365678148507804 1
 84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\utility-types\dist\index.js134365678150751847 0
 69C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite134365678183653102 1
@@ -165,18 +147,14 @@
 64C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel134365702639487871 1
 104C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\src\requests\WriteBundleRequest.js134365678193756878 0
 61C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\.bin134365702643474546 1
-109C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\esm\_object_without_properties_loose.js134365678155915359 0
-82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\source-map-js\lib\util.js134365702641225424 0
-68C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\ansi-styles134365678148571862 1
-103C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\cjs\_class_private_method_set.cjs134365678153079722 0
-95C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr\dist\index-no-eval.min.js.map134365678166841920 0
-73C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr-extract134365678148697658 1
-80C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\reporter-tracer134365678185768417 1
-75C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\.package-lock.json134365795968226546 0
-93C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_type_of\package.json134365678160417610 0
-65C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\src134365678198636685 1
-61C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@img134365795950637219 1
-104C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\input-file-accept.js134365678171485305 0
+99C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\markdown-ansi\lib\markdown-ansi.js134365678156069818 0
+112C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_ts_add_disposable_resource\package.json134365678160242899 0
+77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\electron-to-chromium134365678158464196 1
+89C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\update-browserslist-db\README.md134365678163515694 0
+78C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\packager-html134365678181899695 1
+81C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\json5\dist\index.min.mjs134365678166643794 0
+90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\eot.js134365678168728363 0
+62C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@lmdb134365678145510226 1
 97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\array-flat.js134365678158991754 0
 65C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\escalade134365678148840219 1
 66C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@mischnic134365678145421019 1
@@ -191,6 +169,10 @@
 77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sharp\lib\index.d.ts134365795954807201 0
 78C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\ordered-binary\assets134365678149511444 1
 68C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\detect-libc134365678158337678 1
+81C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\baseline-browser-mapping134365678153635210 1
+93C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_extends\package.json134365678159336239 0
+89C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\src\_instanceof.mjs134365678161838240 0
+103C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\wasm-multi-value.js134365678181455499 0
 99C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\font-kerning.js134365678169644130 0
 87C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\type-fest\ts41\snake-case.d.ts134365678159850899 0
 95C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\src\public\BundleGroup.js134365678189884553 0
@@ -233,6 +215,11 @@
 100C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\css-animation.js134365678162471633 0
 101C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\watcher\node_modules\detect-libc\lib134365678148697658 1
 66C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\commander134365678185155205 1
+77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\dotenv\lib\main.d.ts134365678167468696 0
+70C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\dotenv-expand134365678166956840 1
+102C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\node-gyp-build-optional-packages\package.json134365678152730383 0
+112C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_object_destructuring_empty\package.json134365678159817679 0
+77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\json5\lib\index.d.ts134365678166772741 0
 84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\node-addon-api\node_api.gyp134365678148436771 0
 65C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\has-flag134365678148571862 1
 94C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_to_array\package.json134365678160172913 0
@@ -247,6 +234,9 @@
 61C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb134365678202668459 1
 69C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lightningcss134365678163448954 1
 108C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\dom-manip-convenience.js134365678168437168 0
+113C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\package-manager\test\fixtures\has-foo\subpackage134365678190258872 1
+84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lightningcss-win32-x64-msvc134365678148532101 1
+88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\GD.js134365678169990797 0
 91C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lz4\lib\xxhash.h134365678200438156 0
 74C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\picomatch\LICENSE134365678148965338 0
 78C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\codeframe\src134365678166144932 1
@@ -303,6 +293,14 @@
 80C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\dotenv-expand\config.js134365678166663777 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\JE.js134365678172005107 0
 76C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\tslib\tslib.es6.mjs134365678172833122 0
+61C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sass134365702642298632 1
+119C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\custom-format-mismatch\package.json134365678194050263 0
+94C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_defaults\package.json134365678159191649 0
+106C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\invalid-source-missing134365678194274643 1
+100C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\src\_sliced_to_array_loose.mjs134365678162195889 0
+82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\semver\functions\patch.js134365678167941285 0
+107C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\alternate-stylesheet.js134365678158774814 0
+100C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\trusted-types.js134365678180266296 0
 82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\dotenv-expand\config.d.ts134365678166899718 0
 92C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\alt-af.js134365678156835906 0
 63C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\semver134365678168301432 1
@@ -353,7 +351,7 @@
 82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\weak-lru-cache\index.d.ts134365678148828937 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\MT.js134365678174815312 0
 86C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\weak-lru-cache\LRFUExpirer.js134365678148571862 0
-55C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\styles134376914422309891 1
+55C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\styles134413318969209292 1
 101C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\watcher\src\macos\FSEventsBackend.cc134365678163986664 0
 109C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\passive-event-listener.js134365678176099870 0
 74C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\readdirp\index.js134365702641265505 0
@@ -403,12 +401,15 @@
 76C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\chokidar\handler.js134365702640518256 0
 74C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\parcel\lib\bin.js134365678187503938 0
 81C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\utility-types\SUPPORT.md134365678151287029 0
+99C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\utility-types\dist\aliases-and-guards.d.ts134365678151346302 0
+82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\semver\functions\rsort.js134365678168104328 0
 97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\utility-types\dist\aliases-and-guards.js134365678150668300 0
 101C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\utility-types\dist\aliases-and-guards.js.map134365678150877770 0
 87C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\electron-to-chromium\README.md134365678158479069 0
 99C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\utility-types\dist\functional-helpers.d.ts134365678151384518 0
 85C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_create_super134365678159118874 1
 99C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\console-time.js134365678161985325 0
+97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\utility-types\dist\functional-helpers.js134365678150718270 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\utility-types\dist\index.js.map134365678150917860 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\EC.js134365678168592239 0
 102C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr-extract\node_modules\detect-libc\lib134365678148672440 1
@@ -663,9 +664,6 @@
 73C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\tslib\tslib.d.ts134365678172879322 0
 92C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sass\types\value\argument_list.d.ts134365702642318518 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\CO.js134365678161705751 0
-89C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\lib\ParcelConfig.js134365678191469757 0
-77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\tslib\tslib.es6.html134365678152585896 0
-90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\dist\lib\statuses.js134365678178971788 0
 113C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\src\_class_apply_descriptor_destructure.mjs134365678160894734 0
 75C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\tslib\tslib.es6.js134365678172084161 0
 98C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\geolocation.js134365678170040804 0
@@ -744,13 +742,6 @@
 102C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\referrer-policy.js134365678177196552 0
 109C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\node_modules\node-addon-api\tools\conversion.js134365678189894525 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\source-map-js\lib\base64-vlq.js134365702639998741 0
-114C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\css-font-rendering-controls.js134365678163468993 0
-86C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\src\_extends.mjs134365678161720947 0
-96C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\src\_apply_decs_2203_r.mjs134365678160650051 0
-71C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\parcel\LICENSE134365678187479007 0
-97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\diagnostic\test\markdown.test.js134365678186038136 0
-91C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\source-map-js\lib\binary-search.js134365702640297262 0
-88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\RO.js134365678177475636 0
 116C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lmdb-data-v1\libraries\liblmdb\mdb_copy.c134365678181412424 0
 114C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\node-releases\data\release-schedule\release-schedule.json134365678151012970 0
 108C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\types-internal\lib\DependencySpecifier.d.ts134365678166609760 0
@@ -785,6 +776,9 @@
 74C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\chokidar\index.js134365702640785493 0
 100C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\tabindex-attr.js134365678179525397 0
 80C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sharp\src\operations.cc134365795951503549 0
+79C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\diagnostic\src134365678185789384 1
+85C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\reporter-cli\LICENSE134365678187656055 0
+78C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\sharp\src\pipeline.cc134365795951648603 0
 73C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\rust\lib134365678173394817 1
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\DE.js134365678167734040 0
 90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\semver\functions\compare-build.js134365678167148451 0
@@ -1074,6 +1068,8 @@
 111C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lmdb\libraries\liblmdb\mtest_remap.c134365678196079672 0
 97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\reporter-dev-server\package.json134365678196935321 0
 87C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\regenerator-runtime\runtime.js134365678158679442 0
+109C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\keyboardevent-location.js134365678172522663 0
+73C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\readdirp\LICENSE134365702641064028 0
 91C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\src\Transformation.js134365678193292081 0
 103C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\css-first-letter.js134365678163300782 0
 71C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\.bin\json5.cmd134365678204941954 0
@@ -1153,6 +1149,8 @@
 85C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\esm\_type_of.js134365678156476001 0
 99C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr-extract\bin\download-prebuilds.js134365678148571862 0
 76C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\parcel\package.json134365678187671621 0
+82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\parcel\src\.eslintrc.json134365678187641146 0
+100C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\sharedworkers.js134365678178165001 0
 74C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\parcel\src\bin.js134365678187526060 0
 106C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\css-in-out-of-range.js134365678163714819 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\LR.js134365678173647676 0
@@ -1165,6 +1163,8 @@
 114C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\node-gyp-build-optional-packages\node_modules\detect-libc134365678148802381 1
 76C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\get-port\index.d.ts134365678183465509 0
 74C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\parcel\lib\cli.js134365678187547924 0
+70C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\cache134365678172833122 1
+79C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\ordered-binary\.claude134365678148112634 1
 97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_class_private_field_init134365678158609457 1
 77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\ordered-binary\.idea134365678149581445 1
 118C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\error-overlay\src\containers\RuntimeErrorContainer.js134365678159156558 0
@@ -1383,6 +1383,8 @@
 98C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\namer-default\src\DefaultNamer.js134365678184653210 0
 78C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\chalk\source\index.js134365678148299873 0
 83C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr\dist\index.min.js134365678165335073 0
+95C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\src\_class_call_check.mjs134365678160959887 0
+87C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr\dist\index.min.js.map134365678167236365 0
 78C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr\dist\test.js134365678166245454 0
 91C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\context134365678193967393 1
 82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\msgpackr\dist\test.js.map134365678167747932 0
@@ -1441,6 +1443,7 @@
 73C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\src\dbi.cpp134365678197613862 0
 75C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\plugin\lib134365678172295451 1
 77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\src\lmdb-js.cpp134365678197710906 0
+67C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\fundo.4d653432.png134413318525126247 0
 72C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\clone\clone.iml134365678148672440 0
 75C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\src\lmdb-js.h134365678198656539 0
 100C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\vector-effect.js134365678181005487 0
@@ -1486,8 +1489,6 @@
 75C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\globals\index.d.ts134365678166609760 0
 86C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\cache\src\IDBCache.js134365678172492608 0
 76C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dist\index.cjs134365678196982202 0
-101C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-postcss\lib\constants.js134365678175681897 0
-76C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dict\dict2.txt134365678202727316 0
 79C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lmdb134365678167747932 1
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\ST.js134365678178949169 0
 72C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\clone\README.md134365678148451092 0
@@ -1562,7 +1563,7 @@
 112C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lmdb-data-v1\libraries\liblmdb\midl.c134365678195902981 0
 90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_iterable_to_array134365678159706088 1
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\BE.js134365678159766838 0
-68C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\styles\main.css.map134376914422289908 0
+68C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\styles\main.css.map134413318969209292 0
 114C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lmdb-data-v1\libraries\liblmdb\mtest3.c134365678196216464 0
 114C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lmdb-data-v1\libraries\liblmdb\mtest6.c134365678196357842 0
 119C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\custom-targets-distdir\package.json134365678194080246 0
@@ -1620,6 +1621,8 @@
 104C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lightningcss\node_modules\detect-libc\README.md134365678148770531 0
 107C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\runtime-js\lib\helpers\node\node-loader.js134365678188706872 0
 104C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lmdb\libraries\liblmdb\midl.h134365678200100158 0
+102C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\matchesselector.js134365678173817608 0
+106C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lmdb\libraries\liblmdb\module.c134365678195976690 0
 106C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\lmdb\dependencies\lmdb\libraries\liblmdb\module.h134365678200120134 0
 74C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data134365678181005487 1
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\GM.js134365678170328737 0
@@ -1696,6 +1699,8 @@
 73C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\is-glob\index.js134365678148272207 0
 78C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\browserslist\error.js134365678167207312 0
 80C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\is-extglob\package.json134365678148122717 0
+90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\config-default\index.json134365678188863118 0
+77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\is-extglob\README.md134365678148272207 0
 94C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\colr-v1.js134365678161913045 0
 76C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\is-arrayish\LICENSE134365795951426236 0
 96C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\xhtmlsmil.js134365678182792418 0
@@ -1810,8 +1815,6 @@
 78C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\color-string\index.js134365795951628194 0
 97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\lib\public\PluginOptions.js134365678191939986 0
 77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\color-string\LICENSE134365795951603054 0
-80C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-svg134365678173247512 1
-82C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\color-string\package.json134365795951638485 0
 74C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\cache\lib134365678172845633 1
 75C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\color-name\LICENSE134365678148440088 0
 77C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\color-name\README.md134365678148507804 0
@@ -1970,7 +1973,7 @@
 97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\profiler\src\SamplingProfiler.js134365678169825956 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\KG.js134365678172572646 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\KI.js134365678172622614 0
-90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\Back ground img - evento fic.7f1771e1.jpg134376911154943268 0
+90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\Back ground img - evento fic.7f1771e1.jpg134409296613168269 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\KM.js134365678172644592 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\KN.js134365678172654609 0
 112C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\document-scrollingelement.js134365678168383988 0
@@ -2058,6 +2061,7 @@
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\SI.js134365678178457961 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\SK.js134365678178569191 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\SL.js134365678178596900 0
+88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\SM.js134365678178644082 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\SN.js134365678178671297 0
 111C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\features\mediacapture-fromelement.js134365678174143482 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\caniuse-lite\data\regions\SO.js134365678178716957 0
@@ -2618,8 +2622,7 @@
 94C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\baseline-browser-mapping\dist\cli.cjs134365678152245236 0
 97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\baseline-browser-mapping\dist\index.d.ts134365678153570732 0
 95C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\baseline-browser-mapping\dist\index.js134365678152454858 0
-96C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\node-resolver-core\package.json134365678198138489 0
-67C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\base-x\src134365678167911291 1
+97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\baseline-browser-mapping\dist\types.d.ts134365678153610742 0
 79C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\ansi-styles\index.d.ts134365678148607649 0
 76C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\ansi-styles\license134365678148122717 0
 115C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\_\_tagged_template_literal_loose\package.json134365678160122887 0
@@ -2991,7 +2994,7 @@
 85C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\package-manager\test134365678190014524 1
 104C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\cjs\_skip_first_generator_next.cjs134365678154163514 0
 94C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\cjs\_sliced_to_array.cjs134365678154186179 0
-56C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\main.js134376911155013290 0
+56C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\main.js134413318525592163 0
 94C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\cjs\_super_prop_base.cjs134365678154207863 0
 108C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\cjs\_tagged_template_literal_loose.cjs134365678154222488 0
 84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@swc\helpers\cjs\_throw.cjs134365678154260192 0
@@ -3241,6 +3244,7 @@
 84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-svg\lib134365678173179799 1
 84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-svg\src134365678173216090 1
 102C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-svg\src\SVGTransformer.js134365678173227419 0
+102C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-svg\lib\SVGTransformer.js134365678173179799 0
 104C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\src\requests\ParcelBuildRequest.js134365678191449762 0
 94C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-sass\package.json134365702642929702 0
 85C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-sass\src134365702642889617 1
@@ -3303,7 +3307,7 @@
 93C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-babel\src\jsx.js134365678178934848 0
 151C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\local-plugin-config-pkg\node_modules\parcel-config-local\index.json134365678193839461 0
 107C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-babel\src\remapAstLocations.js134365678179001238 0
-71C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\Evento fic.59712999.js134376911154820571 0
+71C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\Evento fic.59712999.js134413318525422000 0
 95C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-babel\src\types.js134365678179041302 0
 95C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\transformer-babel\src\utils.js134365678179088305 0
 74C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\graph\lib134365678174408160 1
@@ -3429,7 +3433,6 @@
 81C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\packager-svg\src134365678180417534 1
 96C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\packager-svg\src\SVGPackager.js134365678180427615 0
 85C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\packager-raw\LICENSE134365678180748064 0
-81C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\packager-raw\src134365678180788074 1
 80C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\packager-js\lib134365678184276864 1
 84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\packager-js\LICENSE134365678183415482 0
 80C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\packager-js\src134365678184340297 1
@@ -3472,8 +3475,6 @@
 126C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\invalid-target-source-missing\package.json134365678194348410 0
 115C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\package-manager\test\fixtures\has-foo\node_modules134365678189049508 1
 115C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\package-manager\test\fixtures\has-foo\package.json134365678190244999 0
-104C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\config-node-pipeline134365678188135260 1
-119C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\package-manager\test\fixtures\has-foo\node_modules\foo134365678190207800 1
 105C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\core\test\fixtures\common-targets-ignore134365678193927403 1
 124C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\package-manager\test\fixtures\has-foo\node_modules\index.js134365678189049508 0
 113C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@parcel\package-manager\test\fixtures\empty\package.json134365678190133664 0
@@ -3716,7 +3717,7 @@
 96C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@img\sharp-win32-x64\lib\libvips-42.dll134365795963806802 0
 97C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\@img\sharp-win32-x64\lib\libvips-cpp.dll134365795964444821 0
 90C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\.bin\baseline-browser-mapping.cmd134365678204956987 0
-59C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\index.html134376913405313941 0
+59C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\index.html134413318525256261 0
 73C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\.bin\detect-libc134365678204928200 0
 89C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\.bin\download-lmdb-prebuilds.cmd134365678204956987 0
 89C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\.bin\download-msgpackr-prebuilds134365678204956987 0
@@ -3736,6 +3737,8 @@
 84C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\.bin\update-browserslist-db134365678204968475 0
 88C:\Users\gabri\Desktop\2026\Ebac\Evento fic\node_modules\.bin\update-browserslist-db.ps1134365678204968475 0
 69C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\backend.479f2e1e.png134376865041499773 0
-95C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\Captura de tela 2026-10-28 164501.a571aa98.png134376911155003340 0
-75C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\Evento fic.59712999.js.map134376911154920565 0
-64C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\styles\main.css134376914422259997 0
+95C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\Captura de tela 2026-10-28 164501.a571aa98.png134409296613706712 0
+71C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\ebac_logo.739fcc0e.svg134413318525412004 0
+71C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\ebac_logo.878b4a30.svg134413117201754062 0
+75C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\Evento fic.59712999.js.map134413318525472000 0
+64C:\Users\gabri\Desktop\2026\Ebac\Evento fic\dist\styles\main.css134413318969179739 0
